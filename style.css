@@ -196,8 +196,14 @@ dialog img { max-height: 88vh; border-radius: 12px; }
 /*  CELULAR  */
 @media (max-width: 760px) {
   .menu-btn { display: block; }
-  .menu { display: none; order: 3; width: 100%; flex-direction: column; align-items: flex-start; padding: 12px 0; }
+  .menu { display: none; order: 3; width: 100%; flex-direction: column; align-items: flex-end; padding: 12px 0; }
   .menu.aberto { display: flex; }
+  /* links sem borda ganham o mesmo recuo dos botões (18px de espaço + 2px de borda),
+     assim o texto de todos os itens termina na mesma linha */
+  .menu a:not(.btn) { padding: 0 20px; }
+  /* botão de tema: some do topo e só aparece com o menu aberto, logo abaixo dos links, à direita */
+  .tema-btn { display: none; order: 4; }
+  .menu.aberto ~ .tema-btn { display: inline-flex; margin: -4px 0 12px auto; padding: 8px 18px; font-size: 1rem; }
   .hero { grid-template-columns: 1fr; padding: 40px 6vw 50px; }
   .hero-foto img { max-height: 240px; }
 
