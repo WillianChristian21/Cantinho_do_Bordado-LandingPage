@@ -207,6 +207,11 @@ dialog img { max-height: 88vh; border-radius: 12px; }
   .hero { grid-template-columns: 1fr; padding: 40px 6vw 50px; }
   .hero-foto img { max-height: 240px; }
 
+  /* conteúdo centralizado no celular: início, títulos das seções e cartão de bordados */
+  .hero-texto, .secao h2, .card { text-align: center; }
+  .hero p { margin-inline: auto; }              /* o parágrafo tem largura máxima: centraliza a caixa dele também */
+  .chips, .filtros { justify-content: center; } /* etiquetas e filtros ficam no meio da linha */
+
   /* galeria em 2 colunas no celular, para as fotos e vídeos não ocuparem a tela toda */
   .galeria { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .play-btn .icone { width: 50px; height: 50px; }
